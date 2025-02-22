@@ -1,8 +1,4 @@
-# Software Engineering Course
-
-En este curso, vamos a cubrir todos los temas vistos en el curso de Ingeniería de Software en un solo caso, que es:
-
-**Desarrollar una solución de software para un hotel.** El objetivo principal del sistema es automatizar y optimizar las operaciones diarias del hotel. El sistema debe ser capaz de manejar múltiples funciones y debe ser fácil de usar tanto para el personal del hotel como para los huéspedes.
+En la creacion del proyecto de software surgieron estos artefactos que intentan describir el levantamiento del proyecto
 
 ## Índice
 
