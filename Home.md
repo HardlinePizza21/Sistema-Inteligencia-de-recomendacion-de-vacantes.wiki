@@ -2,7 +2,7 @@ Es una funcionalidad para la estructura actual de la web de magneto que facilita
 
 ## Índice
 
-- [Requisitos](#requisitos)
-- [Historias de usuario](#historias-de-usuario)
-- [Diagramas](#diagramas)
-- [Casos de uso](#casos-de-uso)
+- [Requisitos](#Requisitos)
+- [Historias de usuario](#Historias-de-usuario)
+- [Diagramas](#Diagramas)
+- [Casos de uso](#Casos-de-uso)
